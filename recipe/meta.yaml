@@ -3,7 +3,7 @@
 
 package:
   name: r-platetools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ab20dc75b72392d8e305abbd86a9698891a73dc7e24b361abe627ce4cd8091f8
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
